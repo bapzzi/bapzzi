@@ -36,11 +36,11 @@
 
 ### ✍️ Recent TIL
 
-<!-- BLOG-POST-LIST:START --><a href="https://bapzzi.tistory.com/49">&lt;LG CNS 6기] 최종 프로젝트 1일차 TIL &middot; 서비스 구성도와 문서 기준</a><br/>
+<!-- BLOG-POST-LIST:START --><a href="https://bapzzi.tistory.com/50">&lt;LG CNS 6기] 최종 프로젝트 2일차 TIL &middot; 최종 기준 설계와 중간 발표 방향</a><br/>
+<a href="https://bapzzi.tistory.com/49">&lt;LG CNS 6기] 최종 프로젝트 1일차 TIL &middot; 서비스 구성도와 문서 기준</a><br/>
 <a href="https://bapzzi.tistory.com/48">&lt;LG CNS 6기] MSA II 6일차 TIL &middot; 컨트롤러와 라벨, 롤링 업데이트, Service 타입</a><br/>
 <a href="https://bapzzi.tistory.com/47">&lt;LG CNS 6기] MSA II 5일차 TIL &middot; 파드와 Deployment, Service와 MetalLB</a><br/>
 <a href="https://bapzzi.tistory.com/46">&lt;LG CNS 6기] MSA II 4일차 TIL &middot; 이미지 저장소와 쿠버네티스 클러스터 구성</a><br/>
-<a href="https://bapzzi.tistory.com/45">&lt;LG CNS 6기] MSA II 3일차 TIL &middot; 컨테이너 네트워크와 이미지 옮기기</a><br/>
 <!-- BLOG-POST-LIST:END -->
 
 <picture>
